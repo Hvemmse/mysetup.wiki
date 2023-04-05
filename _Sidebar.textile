@@ -1,7 +1,6 @@
-<!DOCTYPE html>
 <html>
 <head>
-	<title>Eksempel på en højre sidebar</title>
+	<title> Mine Links</title>
 	<style>
 		body {
 			margin: 0;
@@ -38,11 +37,11 @@
 		<a href="https://simens.dk">Simens.dk</a>
 		<a href="https://112support.dk">112support.dk</a>
 		<a href="https://testsite.ai4all.dk">Testsite.ai4all.dk</a>
-		<a href="#">Link 4</a>
+	
 	</div>
 
 	<!-- Resten af dit HTML-indhold går her -->
-	<h1>Velkommen til min hjemmeside</h1>
+	<h1>Velkomme til denne Wiki</h1>
 	<p>Her er noget indhold til min hjemmeside.</p>
 </body>
 </html>
